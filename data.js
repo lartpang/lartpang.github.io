@@ -300,18 +300,17 @@ const SITE_DATA = {
       "language": "JavaScript",
       "stars": 1,
       "forks": 0,
-      "watchers": 1,
+      "watchers": 0,
       "license": "AGPL-3.0",
       "topics": [
         "zotero",
         "zotero-10",
         "zotero-addon",
         "zotero-api",
-        "zotero-plugin",
-        "zotero-plugin-development"
+        "zotero-plugin"
       ],
       "updatedAt": "2026-11-30T02:59:04Z",
-      "pushedAt": "2026-11-29T17:22:27Z",
+      "pushedAt": "2026-11-30T09:36:59Z",
       "image": "https://cdn.jsdelivr.net/gh/lartpang/zotero-ref-peek@main/addon/icon.svg"
     },
     {
@@ -325,15 +324,14 @@ const SITE_DATA = {
       "language": "JavaScript",
       "stars": 1,
       "forks": 0,
-      "watchers": 1,
+      "watchers": 0,
       "license": "AGPL-3.0",
       "topics": [
         "zotero",
         "zotero-addon",
         "zotero-plugin",
         "zotero10",
-        "zotero8",
-        "zotero9"
+        "zotero8"
       ],
       "updatedAt": "2026-11-30T02:59:02Z",
       "pushedAt": "2026-11-29T11:01:47Z",
@@ -360,7 +358,7 @@ const SITE_DATA = {
         "spiking-neural-network"
       ],
       "updatedAt": "2026-11-12T16:11:39Z",
-      "pushedAt": "2026-11-27T00:51:15Z"
+      "pushedAt": "2026-11-29T15:31:16Z"
     },
     {
       "name": "DynamicConvolutionOperator",
@@ -759,7 +757,7 @@ const SITE_DATA = {
         "machine-learning"
       ],
       "updatedAt": "2026-10-29T12:59:10Z",
-      "pushedAt": "2026-11-25T14:38:51Z"
+      "pushedAt": "2026-11-29T13:41:00Z"
     },
     {
       "name": "SAMs-CDConcepts-Eval",
@@ -1654,12 +1652,12 @@ const SITE_DATA = {
     }
   ],
   "live": {
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-30",
     "github": {
-      "followers": 547,
-      "repos": 79,
-      "stars": 6154,
-      "forks": 666
+      "followers": 550,
+      "repos": 81,
+      "stars": 6202,
+      "forks": 672
     },
     "yuque": {
       "docs": 319,
@@ -2075,40 +2073,40 @@ const SITE_DATA = {
     ]
   },
   "theme": {
-    "week": "2026-W48",
-    "seed": 1509042200,
-    "hue": 198,
-    "accentHue": 31,
+    "week": "2026-W49",
+    "seed": 4163477961,
+    "hue": 256,
+    "accentHue": 51,
     "tones": {
       "art": {
-        "paper": "#ecf1f3",
-        "raised": "#f2f6f7",
-        "ink": "#1a282e",
-        "soft": "#435056",
-        "faint": "#606c71",
-        "rule": "#d3dbdf",
-        "line": "#2f5160",
-        "accent": "#955e23"
+        "paper": "#eeecf3",
+        "raised": "#f4f2f7",
+        "ink": "#28213b",
+        "soft": "#504a5e",
+        "faint": "#6c6779",
+        "rule": "#d6d3df",
+        "line": "#3c2f60",
+        "accent": "#74671b"
       },
       "paper": {
-        "paper": "#f9fafa",
+        "paper": "#faf9fa",
         "raised": "#ffffff",
-        "ink": "#1f3037",
-        "soft": "#4a585e",
-        "faint": "#677479",
-        "rule": "#dee5e7",
-        "line": "#2f5160",
-        "accent": "#9d6325"
+        "ink": "#28213b",
+        "soft": "#575167",
+        "faint": "#736e81",
+        "rule": "#e1dee7",
+        "line": "#3c2f60",
+        "accent": "#80721e"
       },
       "ink": {
-        "paper": "#0d1011",
-        "raised": "#161b1d",
-        "ink": "#dde2e3",
-        "soft": "#b2babd",
-        "faint": "#8d969a",
-        "rule": "#2a2f32",
-        "line": "#a3b8c2",
-        "accent": "#e2a05a"
+        "paper": "#0e0d11",
+        "raised": "#18161d",
+        "ink": "#dfdde3",
+        "soft": "#b5b2bd",
+        "faint": "#918d9a",
+        "rule": "#2c2a32",
+        "line": "#aca3c2",
+        "accent": "#e2ce5a"
       }
     }
   }
