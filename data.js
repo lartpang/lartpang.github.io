@@ -87,7 +87,7 @@ const SITE_DATA = {
       "desc": "Checks BibTeX entries against academic sources right in the browser, catching hallucinated references, wrong authors or years, missing DOIs and duplicates.",
       "section": "web",
       "repo": "lartpang/BibSentry",
-      "imageZoom": 1.15
+      "imageZoom": 2.37
     },
     {
       "date": "2026-08",
@@ -108,7 +108,7 @@ const SITE_DATA = {
     {
       "section": "eval",
       "repo": "lartpang/PyIRSTDMetrics",
-      "imageZoom": 1.3
+      "imageZoom": 1.61
     },
     {
       "section": "eval",
@@ -143,9 +143,25 @@ const SITE_DATA = {
       "repo": "lartpang/DynamicConvolutionOperator"
     },
     {
+      "date": "2026-11",
+      "section": "tools",
+      "repo": "lartpang/zotero-ref-peek",
+      "imageZoom": 1.35,
+      "title": "Ref Peek",
+      "desc": "A Zotero plugin for reading PDFs with citations: click one and the reference opens in a side pane, while you keep your place in the text."
+    },
+    {
+      "date": "2026-11",
+      "section": "tools",
+      "repo": "lartpang/zotero-fulltext-plus",
+      "imageZoom": 1.35,
+      "title": "Fulltext Plus",
+      "desc": "A Zotero plugin that finds full text in parallel with real timeouts and cancellation, checks citation metadata, and attaches PDFs you download yourself."
+    },
+    {
       "section": "tools",
       "repo": "lartpang/FileShelf",
-      "imageZoom": 1.25
+      "imageZoom": 2.58
     },
     {
       "section": "tools",
@@ -272,6 +288,56 @@ const SITE_DATA = {
       "updatedAt": "2026-09-06T13:26:57Z",
       "pushedAt": "2026-08-23T14:11:18Z",
       "image": "https://raw.githubusercontent.com/lartpang/BibSentry/main/assets/logo.png"
+    },
+    {
+      "name": "zotero-ref-peek",
+      "repo": "lartpang/zotero-ref-peek",
+      "fullName": "lartpang/zotero-ref-peek",
+      "owner": "lartpang",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/26847524?v=4",
+      "url": "https://github.com/lartpang/zotero-ref-peek",
+      "desc": "Ref Peek is a Zotero plugin for reading PDFs with citations. Click a citation and the reference opens in a side pane, while you keep your place in the text.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "license": "AGPL-3.0",
+      "topics": [
+        "zotero",
+        "zotero-10",
+        "zotero-addon",
+        "zotero-api",
+        "zotero-plugin",
+        "zotero-plugin-development"
+      ],
+      "updatedAt": "2026-11-30T02:59:04Z",
+      "pushedAt": "2026-11-29T17:22:27Z",
+      "image": "https://cdn.jsdelivr.net/gh/lartpang/zotero-ref-peek@main/addon/icon.svg"
+    },
+    {
+      "name": "zotero-fulltext-plus",
+      "repo": "lartpang/zotero-fulltext-plus",
+      "fullName": "lartpang/zotero-fulltext-plus",
+      "owner": "lartpang",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/26847524?v=4",
+      "url": "https://github.com/lartpang/zotero-fulltext-plus",
+      "desc": "Fulltext Plus: parallel, cancellable full-text finder and citation-metadata checker for Zotero 10",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "license": "AGPL-3.0",
+      "topics": [
+        "zotero",
+        "zotero-addon",
+        "zotero-plugin",
+        "zotero10",
+        "zotero8",
+        "zotero9"
+      ],
+      "updatedAt": "2026-11-30T02:59:02Z",
+      "pushedAt": "2026-11-29T11:01:47Z",
+      "image": "https://cdn.jsdelivr.net/gh/lartpang/zotero-fulltext-plus@main/addon/content/icons/icon.svg"
     },
     {
       "name": "DailyArxiv",

@@ -454,8 +454,8 @@ function renderSharing(D) {
     const list = items.filter(it => it.section === sec.id)
       .toSorted((a, b) => stars(b) - stars(a) || String(b.date || '').localeCompare(String(a.date || '')));
     if (!list.length) return '';
-    return `<section class="block share-group" aria-labelledby="sec-${esc(sec.id)}">
-      <h2 class="label" id="sec-${esc(sec.id)}">${esc(sec.title)}</h2>
+    return `<section class="year share-group" aria-labelledby="sec-${esc(sec.id)}">
+      <h2 class="year-n" id="sec-${esc(sec.id)}">${esc(sec.title)}</h2>
       <div class="cards">${list.map(it => {
         const p = it.p, url = it.url || p?.url;
         const meta = p
