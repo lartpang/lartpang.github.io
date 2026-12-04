@@ -75,7 +75,7 @@ const SITE_DATA = {
       "date": "2026-10",
       "title": "DailyDataset",
       "url": "https://lartpang.github.io/DailyDataset/",
-      "source": "https://github.com/lartpang/DailyDataset",
+      "repo": "lartpang/DailyDataset",
       "desc": "A daily calendar of dataset and benchmark preprints collected from arXiv and Preprints.org, archived back to 2021.",
       "section": "web"
     },
@@ -141,6 +141,19 @@ const SITE_DATA = {
     {
       "section": "models",
       "repo": "lartpang/DynamicConvolutionOperator"
+    },
+    {
+      "section": "models",
+      "repo": "lartpang/ZoomNeXt",
+      "desc": "A unified collaborative pyramid network for camouflaged object detection in images and videos (TPAMI 2024)."
+    },
+    {
+      "date": "2026-12",
+      "section": "tools",
+      "repo": "lartpang/zotero-cite-check",
+      "imageZoom": 1.35,
+      "title": "Cite Check",
+      "desc": "A Zotero plugin that checks whether cited papers support a claim and links each citation to the highlighted evidence in the source PDF."
     },
     {
       "date": "2026-11",
@@ -310,7 +323,7 @@ const SITE_DATA = {
         "zotero-plugin"
       ],
       "updatedAt": "2026-11-30T02:59:04Z",
-      "pushedAt": "2026-11-30T09:36:59Z",
+      "pushedAt": "2026-12-02T06:56:28Z",
       "image": "https://cdn.jsdelivr.net/gh/lartpang/zotero-ref-peek@main/addon/icon.svg"
     },
     {
@@ -334,7 +347,7 @@ const SITE_DATA = {
         "zotero8"
       ],
       "updatedAt": "2026-11-30T02:59:02Z",
-      "pushedAt": "2026-11-29T11:01:47Z",
+      "pushedAt": "2026-12-03T06:40:33Z",
       "image": "https://cdn.jsdelivr.net/gh/lartpang/zotero-fulltext-plus@main/addon/content/icons/icon.svg"
     },
     {
@@ -346,7 +359,7 @@ const SITE_DATA = {
       "url": "https://github.com/lartpang/DailyArxiv",
       "desc": "Update arXiv daily papers about the specific topics.",
       "language": "Python",
-      "stars": 7,
+      "stars": 8,
       "forks": 0,
       "watchers": 0,
       "license": "",
@@ -357,8 +370,8 @@ const SITE_DATA = {
         "snn",
         "spiking-neural-network"
       ],
-      "updatedAt": "2026-11-12T16:11:39Z",
-      "pushedAt": "2026-11-29T15:31:16Z"
+      "updatedAt": "2026-12-03T02:44:04Z",
+      "pushedAt": "2026-12-03T07:12:37Z"
     },
     {
       "name": "DynamicConvolutionOperator",
@@ -524,7 +537,7 @@ const SITE_DATA = {
       "desc": "[NeurIPS 2025 (D&B)] Rethinking Evaluation of Infrared Small Target Detection",
       "language": "Python",
       "stars": 365,
-      "forks": 26,
+      "forks": 25,
       "watchers": 18,
       "license": "MIT",
       "topics": [
@@ -815,13 +828,124 @@ const SITE_DATA = {
       "topics": [],
       "updatedAt": "2026-10-25T02:39:12Z",
       "pushedAt": "2018-08-23T10:35:31Z"
+    },
+    {
+      "name": "zotero-cite-check",
+      "repo": "lartpang/zotero-cite-check",
+      "fullName": "lartpang/zotero-cite-check",
+      "owner": "lartpang",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/26847524?v=4",
+      "url": "https://github.com/lartpang/zotero-cite-check",
+      "desc": "Cite Check is a Zotero plugin that checks whether a paper's citations are supported by the sources they cite. It finds every citation in the paper, has an AI agent of your choice judge each one against the cited text, and writes the results back into both PDFs. Click a citation in the paper, and the passage it rests on opens in a read-only window.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "license": "AGPL-3.0",
+      "topics": [
+        "zotero",
+        "zotero-addon",
+        "zotero-api",
+        "zotero-plugin",
+        "zotero-plugin-development"
+      ],
+      "updatedAt": "2026-12-03T15:39:31Z",
+      "pushedAt": "2026-12-03T09:54:39Z",
+      "image": "https://cdn.jsdelivr.net/gh/lartpang/zotero-cite-check@main/addon/icon.svg"
+    },
+    {
+      "name": "ZoomNeXt",
+      "repo": "lartpang/ZoomNeXt",
+      "fullName": "lartpang/ZoomNeXt",
+      "owner": "lartpang",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/26847524?v=4",
+      "url": "https://github.com/lartpang/ZoomNeXt",
+      "desc": "ZoomNeXt: A Unified Collaborative Pyramid Network for Camouflaged Object Detection (TPAMI 2024)",
+      "language": "Python",
+      "stars": 409,
+      "forks": 33,
+      "watchers": 23,
+      "license": "MIT",
+      "topics": [
+        "camouflage-detection",
+        "camouflaged-object-detection",
+        "camouflaged-target-detection",
+        "image-camouflaged-object-detection",
+        "image-video-unified-model"
+      ],
+      "updatedAt": "2026-11-05T16:25:11Z",
+      "pushedAt": "2026-12-02T08:01:34Z"
+    },
+    {
+      "name": "DailyDataset",
+      "repo": "lartpang/DailyDataset",
+      "fullName": "lartpang/DailyDataset",
+      "owner": "lartpang",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/26847524?v=4",
+      "url": "https://github.com/lartpang/DailyDataset",
+      "desc": "Collect the dataset introduced by daily preprint papers.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "license": "MIT",
+      "topics": [],
+      "updatedAt": "2026-11-23T10:52:43Z",
+      "pushedAt": "2026-12-03T07:47:53Z"
     }
   ],
   "papers": [
     {
+      "id": "tcda",
+      "year": "2026",
+      "title": "Task-Conditioned Detail Allocation for Synthetic Segmentation Data",
+      "authorsHtml": "Chunming He, Dingming Zhang, Jifan Zhang, Yuhan Dong, Longxiang Tang, <span class=\"author-me\">Youwei Pang</span>, Xiaoqi Zhao, Fengyang Xiao, Sina Farsiu",
+      "conf": "ArXiv 2026",
+      "tags": [
+        {
+          "class": "tag-link",
+          "html": "<a href=\"https://arxiv.org/abs/2611.28841\" target=\"_blank\">[Paper (ArXiv)]</a>"
+        }
+      ]
+    },
+    {
+      "id": "cascadejepa",
+      "year": "2026",
+      "title": "CascadeJEPA: Enhancing 3D Geometric Representations via Spatially Coupled Cascaded Prediction",
+      "authorsHtml": "Kailai Zhou, Ziqi Chen, Xiaoning Xu, Yuefeng Wu, Zixuan Fu, Zijun Lin, Zhihao Li, <span class=\"author-me\">Youwei Pang</span>, Xiaoqi Zhao, Xun Cao, Bihan Wen",
+      "conf": "ArXiv 2026",
+      "tags": [
+        {
+          "class": "tag-link",
+          "html": "<a href=\"https://arxiv.org/abs/2611.22686\" target=\"_blank\">[Paper (ArXiv)]</a>"
+        }
+      ]
+    },
+    {
+      "id": "rethinking-figures",
+      "year": "2026",
+      "title": "Do You Miss the Nights We Spent Crafting Figures? Rethinking Teaser and Framework Figures in the Age of Generative AI",
+      "authorsHtml": "Xiaoqi Zhao, <span class=\"author-me\">Youwei Pang</span>, Kailai Zhou",
+      "conf": "ArXiv 2026",
+      "tags": [
+        {
+          "class": "tag-link",
+          "html": "<a href=\"https://arxiv.org/abs/2611.08486\" target=\"_blank\">[Paper (ArXiv)]</a>"
+        },
+        {
+          "class": "tag-link",
+          "html": "<a href=\"https://ntu-ai4x.github.io/Rethinking_Figures/index_en.html\" target=\"_blank\">[Project Page]</a>"
+        },
+        {
+          "class": "tag-link",
+          "html": "<a href=\"https://github.com/NTU-AI4X/NTU-AI4X.github.io/tree/main/Rethinking_Figures\" target=\"_blank\">[Atlas Data (GitHub)]</a>"
+        }
+      ]
+    },
+    {
       "id": "metric-decomposition",
       "year": "2026",
-      "title": "Beyond Pixel Overlap: A Framework for Decomposing Segmentation Evaluation Metrics",
+      "title": "From Formulas to Protocols: A Compositional View of Binary Target Segmentation Metrics",
       "authorsHtml": "<span class=\"author-me\">Youwei Pang</span>, Xiaoqi Zhao",
       "conf": "ArXiv 2026",
       "tags": [
@@ -832,6 +956,10 @@ const SITE_DATA = {
         {
           "class": "tag-link",
           "html": "<a href=\"https://github.com/lartpang/PySODMetrics\" target=\"_blank\">[Code (GitHub)]</a>"
+        },
+        {
+          "class": "tag-link",
+          "html": "<a href=\"https://lartpang.github.io/PySODMetrics/\" target=\"_blank\">[Documentation]</a>"
         }
       ]
     },
@@ -858,6 +986,10 @@ const SITE_DATA = {
         {
           "class": "tag-link",
           "html": "<a href=\"https://arxiv.org/abs/2610.10703\" target=\"_blank\">[Paper (ArXiv)]</a>"
+        },
+        {
+          "class": "tag-link",
+          "html": "<a href=\"https://github.com/NTU-AI4X/OcuFlow\" target=\"_blank\">[Code (GitHub)]</a>"
         }
       ]
     },
@@ -879,8 +1011,12 @@ const SITE_DATA = {
       "year": "2026",
       "title": "GOALS Challenge: Glaucoma OCT Analysis and Layer Segmentation",
       "authorsHtml": "Xiang Li, Wei Li, Huihui Fang, Chubin Ou, Xifei Wei, Xiaoqi Zhao, <span class=\"author-me\">Youwei Pang</span>, Dingyi Rong, Ziyu Zhou, Dechao Sun, Qiaobin Lin, Juntao Jiang, Qi Wei, Limin Huang, Zhihui Tian, Weili Jiang, Lin An, Yi Gou, Chengyun Song, Botond Fazekas, Taha Emre, Yihao Li, Yubo Tan, Yongjie Li, Du Lang, Jue Chen, Hufei Li, Xiaoyang Ye, Jun Wu, Lixin Duan, Huazhu Fu, Fei Li, Yanwu Xu, Xiulan Zhang",
-      "conf": "IEEE Journal of Biomedical and Health Informatics (JBHI), IEEE",
+      "conf": "IEEE Journal of Biomedical and Health Informatics (JBHI) 2026, IEEE",
       "tags": [
+        {
+          "class": "tag-info-doi",
+          "html": "[DOI:10.1109/JBHI.2026.3733194]"
+        },
         {
           "class": "tag-link",
           "html": "<a href=\"https://ieeexplore.ieee.org/abstract/document/11686259\" target=\"_blank\">[Paper (IEEE Xplore)]</a>"
@@ -918,7 +1054,15 @@ const SITE_DATA = {
         },
         {
           "class": "tag-link",
-          "html": "<a href=\"https://github.com/lartpang/LaMoFCBench\" target=\"_blank\">[Code (GitHub)]</a>"
+          "html": "<a href=\"https://github.com/NTU-AI4X/LaMoFCBench\" target=\"_blank\">[Code (GitHub)]</a>"
+        },
+        {
+          "class": "tag-link",
+          "html": "<a href=\"https://www.modelscope.cn/collections/yooweey/LaMoFCBench\" target=\"_blank\">[Data (ModelScope)]</a>"
+        },
+        {
+          "class": "tag-link",
+          "html": "<a href=\"https://huggingface.co/collections/Yoweey/lamofcbench\" target=\"_blank\">[Data (Hugging Face)]</a>"
         }
       ]
     },
@@ -948,6 +1092,10 @@ const SITE_DATA = {
       "tags": [
         {
           "class": "tag-link",
+          "html": "<a href=\"https://neurips.cc/virtual/2026/poster/139640\" target=\"_blank\">[Conference Page (NeurIPS)]</a>"
+        },
+        {
+          "class": "tag-link",
           "html": "<a href=\"https://arxiv.org/abs/2602.03130\" target=\"_blank\">[Paper (ArXiv)]</a>"
         },
         {
@@ -963,6 +1111,10 @@ const SITE_DATA = {
       "authorsHtml": "Yuan Zhao*, <span class=\"author-me\">Youwei Pang</span>*, Lihe Zhang#, Hanqi Liu, Jiaming Zuo#, Huchuan Lu, Xiaoqi Zhao#",
       "conf": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026, IEEE",
       "tags": [
+        {
+          "class": "tag-link",
+          "html": "<a href=\"https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_UniMMAD_Unified_Multi-Modal_and_Multi-Class_Anomaly_Detection_via_MoE-Driven_Feature_CVPR_2026_paper.pdf\" target=\"_blank\">[Paper (CVF Open Access)]</a>"
+        },
         {
           "class": "tag-link",
           "html": "<a href=\"https://arxiv.org/abs/2509.25934\" target=\"_blank\">[Paper (ArXiv)]</a>"
@@ -1007,8 +1159,20 @@ const SITE_DATA = {
       "conf": "International Journal of Computer Vision (IJCV) 2026, Springer",
       "tags": [
         {
+          "class": "tag-info-doi",
+          "html": "[DOI:10.1007/s11263-026-02919-8]"
+        },
+        {
+          "class": "tag-link",
+          "html": "<a href=\"https://link.springer.com/article/10.1007/s11263-026-02919-8\" target=\"_blank\">[Paper (Springer)]</a>"
+        },
+        {
           "class": "tag-link",
           "html": "<a href=\"https://arxiv.org/abs/2508.07797\" target=\"_blank\">[Paper (ArXiv)]</a>"
+        },
+        {
+          "class": "tag-link",
+          "html": "<a href=\"https://github.com/NTU-AI4X/X-ray-PBD\" target=\"_blank\">[Code (GitHub)]</a>"
         }
       ]
     },
@@ -1169,6 +1333,10 @@ const SITE_DATA = {
         {
           "class": "tag-link",
           "html": "<a href=\"https://github.com/lartpang/ZoomNeXt\" target=\"_blank\">[Code (GitHub)]</a>"
+        },
+        {
+          "class": "tag-link",
+          "html": "<a href=\"https://github.com/lartpang/ZoomNeXt#weights-and-results\" target=\"_blank\">[Weights and Results]</a>"
         }
       ]
     },
@@ -1252,7 +1420,7 @@ const SITE_DATA = {
         },
         {
           "class": "tag-link",
-          "html": "<a href=\"https://github.com/Xiaoqi-Zhao-DLUT/X-ray-PBD\" target=\"_blank\">[Code]</a>"
+          "html": "<a href=\"https://github.com/NTU-AI4X/X-ray-PBD\" target=\"_blank\">[Code]</a>"
         }
       ]
     },
@@ -1339,12 +1507,20 @@ const SITE_DATA = {
       "conf": "Machine Intelligence Research (MIR) 2026, Springer",
       "tags": [
         {
+          "class": "tag-info-doi",
+          "html": "[DOI:10.1007/s11633-026-1662-9]"
+        },
+        {
+          "class": "tag-link",
+          "html": "<a href=\"https://www.mi-research.net/article/doi/10.1007/s11633-026-1662-9\" target=\"_blank\">[Paper (MIR)]</a>"
+        },
+        {
           "class": "tag-link",
           "html": "<a href=\"https://arxiv.org/abs/2303.10894\" target=\"_blank\">[Paper (ArXiv)]</a>"
         },
         {
           "class": "tag-link",
-          "html": "<a href=\"https://github.com/Xiaoqi-Zhao-DLUT/MSNet\" target=\"_blank\">[Code (GitHub)]</a>"
+          "html": "<a href=\"https://github.com/Xiaoqi-Zhao-DLUT/MSNet-M2SNet\" target=\"_blank\">[Code (GitHub)]</a>"
         }
       ],
       "award": "MICCAI 2022 GOALS Challenge 2/100"
@@ -1652,12 +1828,12 @@ const SITE_DATA = {
     }
   ],
   "live": {
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-04",
     "github": {
-      "followers": 550,
-      "repos": 81,
-      "stars": 6202,
-      "forks": 672
+      "followers": 554,
+      "repos": 82,
+      "stars": 6208,
+      "forks": 673
     },
     "yuque": {
       "docs": 319,
