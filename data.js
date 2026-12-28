@@ -119,7 +119,7 @@ const SITE_DATA = {
       "desc": "A Python library for evaluating grayscale and binary segmentation masks with NumPy and SciPy.",
       "illustration": "overlap",
       "language": "Python",
-      "stars": 452,
+      "stars": 451,
       "forks": 40
     },
     {
@@ -128,7 +128,7 @@ const SITE_DATA = {
       "desc": "Evaluate salient and camouflaged object detection results across multiple datasets with a single Python toolkit.",
       "illustration": "evaluation",
       "language": "Python",
-      "stars": 354,
+      "stars": 355,
       "forks": 32
     },
     {
@@ -302,7 +302,7 @@ const SITE_DATA = {
       "desc": "A directory of datasets for image segmentation and salient object detection.",
       "illustration": "masks",
       "language": "Markdown",
-      "stars": 647,
+      "stars": 648,
       "forks": 97
     },
     {
@@ -386,32 +386,32 @@ const SITE_DATA = {
       "illustration": "editorial"
     }
   ],
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-28",
   "theme": {
-    "week": "2026-W52",
-    "seed": 3536850652,
-    "hue": 254,
-    "accentHue": 86,
+    "week": "2026-W53",
+    "seed": 1896319117,
+    "hue": 211,
+    "accentHue": 42,
     "tones": {
       "art": {
-        "paper": "#eeecf3",
-        "raised": "#f4f2f7",
-        "ink": "#27213b",
-        "soft": "#514c61",
-        "faint": "#6c6779",
-        "rule": "#d6d3df",
-        "line": "#3b2f60",
-        "accent": "#4d741b"
+        "paper": "#ecf0f3",
+        "raised": "#f2f5f7",
+        "ink": "#1d2834",
+        "soft": "#48515b",
+        "faint": "#636b74",
+        "rule": "#d3d8df",
+        "line": "#2f4660",
+        "accent": "#84661f"
       },
       "paper": {
-        "paper": "#faf9fa",
+        "paper": "#f9fafa",
         "raised": "#ffffff",
-        "ink": "#27213b",
-        "soft": "#565167",
-        "faint": "#736e81",
-        "rule": "#e1dee7",
-        "line": "#3b2f60",
-        "accent": "#537c1d"
+        "ink": "#212d3b",
+        "soft": "#4c5661",
+        "faint": "#6a727c",
+        "rule": "#dee3e7",
+        "line": "#2f4660",
+        "accent": "#8c6d21"
       }
     }
   }
